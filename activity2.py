@@ -1,0 +1,6 @@
+filewrite=open("activity4.txt","w")
+filewrite.write("Hello World\nWelcome to File Handling in Python")
+filewrite.close()
+fileappend=open("activity4.txt","a")
+fileappend.write("\nThis is an appended line.")
+fileappend.close()
